@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" placeholder="Enter your email">
+        <br><br>
+
+        <label>Password:</label><br>
+        <input type="password" placeholder="Enter your password">
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skills" value="html"> HTML
+        <input type="checkbox" name="skills" value="css"> CSS
+        <input type="checkbox" name="skills" value="javascript"> JavaScript
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date">
+        <br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+    <hr>
+
+    <h1>Submitted Students</h1>
+
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Gender</th>
+                <th>Skills</th>
+                <th>DOB</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Bob</td>
+                <td>bob@example.com</td>
+                <td>Male</td>
+                <td>JavaScript</td>
+                <td>2001-11-22</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
